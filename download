@@ -1,0 +1,13 @@
+.env
+*.log
+logs/
+*.db
+*.sqlite3
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+model_artifacts/
+.DS_Store
